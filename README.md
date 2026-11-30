@@ -1,2 +1,3 @@
 # Practice Repo
 สอน Git ดิวะ
+direct
