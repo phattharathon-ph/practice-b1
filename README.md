@@ -1,2 +1,2 @@
-# Practice
+# Git Playground
 สอน Git ครับนาย
