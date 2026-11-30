@@ -1,2 +1,2 @@
-# Practice
-สอน Git ครับนาย
+# Practice Repo
+สอน Git ครับนายหนู
