@@ -1,2 +1,2 @@
-# Git Playground
+# Practice Repo
 สอน Git ครับนาย
